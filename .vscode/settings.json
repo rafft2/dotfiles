@@ -1,0 +1,127 @@
+{
+    // THEME AND FONT
+    "workbench.colorTheme": "Nightcall",
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.fontSize": 15.25,
+    "editor.fontFamily": "'KawaiiMono', 'monospace'",
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "'KawaiiMono'",
+    "terminal.integrated.fontSize": 14.25,
+    "terminal.integrated.lineHeight": 1,
+    
+    // TERMINAL
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "terminal.integrated.initialHint": false,
+    "terminal.integrated.cursorBlinking": false,
+
+    // EDITOR
+    "editor.scrollbar.verticalScrollbarSize": 8,
+    "editor.scrollbar.horizontalScrollbarSize": 8,
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "editor.scrollPredominantAxis": false,
+    "editor.semanticHighlighting.enabled": true,
+    "editor.stickyScroll.enabled": true,
+    "editor.stickyScroll.maxLineCount": 3,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "visible",
+    "editor.minimap.enabled": false,
+    "editor.stickyTabStops": true,
+    "editor.renderWhitespace": "boundary",
+    "editor.tabSize": 4,
+    "editor.renderLineHighlight": "all",
+    "editor.rulers": [80],
+    "editor.inlineSuggest.enabled": false,
+    "editor.glyphMargin": true,
+    "editor.hideCursorInOverviewRuler": true,
+    "editor.overviewRulerBorder": false,
+    "editor.lineNumbers": "on",
+
+    // CURSOR
+    "editor.cursorSmoothCaretAnimation": "off",
+    "editor.cursorBlinking": "solid",
+    "editor.cursorStyle": "block",
+    "editor.cursorSurroundingLines": 6,
+    "editor.occurrencesHighlightDelay": 0,
+
+    // BRACKET
+    "editor.guides.bracketPairs": "active",
+    "editor.matchBrackets": "always",
+    "editor.guides.highlightActiveBracketPair": true,
+    "editor.bracketPairColorization.enabled": true,
+
+    // WORKBENCH
+    "workbench.startupEditor": "none",
+    "workbench.sideBar.location": "left",
+    "workbench.editor.enablePreview": false,
+    "workbench.enableExperiments": false,
+    "workbench.statusBar.visible": true,
+    "workbench.editor.useModal":"off",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.activityBar.location": "top",
+    "window.menuBarVisibility": "classic",
+    "files.autoSave": "onWindowChange",
+
+    // TREE VIEW
+    "workbench.editor.decorations.colors": true,
+    "workbench.tree.expandMode": "singleClick",
+    "workbench.tree.renderIndentGuides": "always",
+    "explorer.sortOrder": "type",
+    "explorer.copyRelativePathSeparator": "/",
+    "files.exclude": { "**/.git": false, },
+
+    // TABS
+    "workbench.editor.pinnedTabSizing": "compact",
+    "workbench.editor.tabSizing": "fit",
+    "workbench.editor.scrollToSwitchTabs": true,
+    "workbench.editor.wrapTabs": true,
+
+    // MISC SETTINGS
+    "git.enabled": true,
+    "git.confirmSync": false,
+    "git.autofetch": "all",
+    "git.autofetchPeriod": 30,
+    "telemetry.telemetryLevel": "off",
+    "extensions.ignoreRecommendations": true,
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "chat.disableAIFeatures": true,
+    "chat.agent.enabled": false,
+    "remote.forwardOnOpen": false,
+    
+    // THEME CUSTOMIZATION
+    "workbench.colorCustomizations":
+    {
+        "Nightcall":
+        {
+        }
+    },
+
+    // EXTENSIONS USED
+    // -- Better C++ Syntax
+    // -- Custom CSS and JS Loader
+    // -- WSL
+    // -- Vim
+    "vscode_custom_css.imports":
+    [
+        "file:///C:/Apps/VSCode/index.js"
+    ],
+
+    "extensions.experimental.affinity":
+    {
+        "vscodevim.vim": 1
+    },
+    "vim.normalModeKeyBindings":
+    [
+        {
+            "before": [":"],
+            "commands":
+            [
+                "workbench.action.showCommands",
+            ],
+            "silent": true
+        },
+    ],
+    "vim.overrideCopy": false,
+    
+}
