@@ -1,12 +1,12 @@
 {
     // THEME AND FONT
-    "workbench.colorTheme": "Nightcall",
+    "workbench.colorTheme": "Gruvbox Dark (Hard)",
     "workbench.iconTheme": "material-icon-theme",
-    "editor.fontSize": 15.25,
-    "editor.fontFamily": "'KawaiiMono', 'monospace'",
-    "editor.fontLigatures": true,
-    "terminal.integrated.fontFamily": "'KawaiiMono'",
-    "terminal.integrated.fontSize": 14.25,
+    "editor.fontSize": 15.2,
+    "editor.fontFamily": "'monospace'",
+    "editor.fontLigatures": false,
+    "terminal.integrated.fontFamily": "'KawaiiMono', 'monospace'",
+    "terminal.integrated.fontSize": 14,
     "terminal.integrated.lineHeight": 1,
     
     // TERMINAL
@@ -29,13 +29,13 @@
     "editor.stickyTabStops": true,
     "editor.renderWhitespace": "boundary",
     "editor.tabSize": 4,
-    "editor.renderLineHighlight": "all",
-    "editor.rulers": [80],
+    "editor.renderLineHighlight": "none",
+    "editor.occurrencesHighlight": "off",
     "editor.inlineSuggest.enabled": false,
     "editor.glyphMargin": true,
     "editor.hideCursorInOverviewRuler": true,
     "editor.overviewRulerBorder": false,
-    "editor.lineNumbers": "on",
+    "editor.lineNumbers": "relative",
 
     // CURSOR
     "editor.cursorSmoothCaretAnimation": "off",
@@ -80,7 +80,7 @@
     "git.enabled": true,
     "git.confirmSync": false,
     "git.autofetch": "all",
-    "git.autofetchPeriod": 30,
+    "git.autofetchPeriod": 120,
     "telemetry.telemetryLevel": "off",
     "extensions.ignoreRecommendations": true,
     "explorer.confirmDelete": false,
@@ -88,40 +88,69 @@
     "chat.disableAIFeatures": true,
     "chat.agent.enabled": false,
     "remote.forwardOnOpen": false,
-    
-    // THEME CUSTOMIZATION
+    "update.mode": "manual",
+
+    // THEME CUSTOMIZATIONS
+    "editor.tokenColorCustomizations":
+    {
+        "[Gruvbox Dark (Hard)]": { "textMateRules":
+        [
+            {
+                "scope": "variable.other.property",
+                "settings": { "foreground": "#dddddd", "fontStyle": "italic" }
+            },
+            {
+                "scope": "string.quoted.double.cpp",
+                "settings": { "foreground": "#aaaaaa", "fontFamily": "monospace", "fontStyle": "italic" },
+            },
+            {
+                "scope": "variable.other.unknown.i.cpp",
+                "settings": { "foreground": "#eeeeee", "fontFamily": "monospace" },
+            },
+        ]}
+    },
     "workbench.colorCustomizations":
     {
-        "Nightcall":
+        "[Gruvbox Dark (Hard)]": 
         {
-        }
+            "statusBar.background": "#1d2021",
+            "statusBar.foreground": "#cccccc",
+            "statusBar.noFolderBackground": "#1d2021",
+            "statusBar.debuggingBackground": "#cc241d",
+            "statusBar.debuggingForeground": "#ebdbb2",
+            "statusBarItem.activeBackground": "#504945",
+            "statusBarItem.remoteBackground": "#458588",
+            "statusBarItem.remoteForeground": "#ebdbb2"
+        },
     },
 
-    // EXTENSIONS USED
-    // -- Better C++ Syntax
-    // -- Custom CSS and JS Loader
-    // -- WSL
-    // -- Vim
-    "vscode_custom_css.imports":
-    [
-        "file:///C:/Apps/VSCode/index.js"
-    ],
-
+    // EXTENSIONS
+    // - Better C++ Syntax
+    // - WSL
+    // - Vim
     "extensions.experimental.affinity":
     {
         "vscodevim.vim": 1
     },
+    "vim.useSystemClipboard": true,
     "vim.normalModeKeyBindings":
     [
         {
             "before": [":"],
             "commands":
             [
-                "workbench.action.showCommands",
+                "workbench.action.quickOpen",
             ],
             "silent": true
         },
     ],
     "vim.overrideCopy": false,
-    
+    "vim.handleKeys":
+    {
+        "<C-c>": false,
+        "<C-v>": false,
+        "<C-a>": false,
+        "<C-f>": false,
+        "<C-x>": false,
+    }
 }
