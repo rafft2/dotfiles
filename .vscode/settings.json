@@ -60,6 +60,7 @@
     "workbench.editor.empty.hint": "hidden",
     "workbench.activityBar.location": "top",
     "window.menuBarVisibility": "classic",
+    "window.openFilesInNewWindow": "off",
     "files.autoSave": "onWindowChange",
 
     // TREE VIEW
@@ -123,6 +124,11 @@
             "statusBarItem.remoteForeground": "#ebdbb2"
         },
     },
+    "files.associations":
+    {
+      "*.glsl": "cpp",
+      "*.hlsl": "cpp",
+    },
 
     // EXTENSIONS
     // - Better C++ Syntax
@@ -152,5 +158,6 @@
         "<C-a>": false,
         "<C-f>": false,
         "<C-x>": false,
-    }
+        "<C-b>": false,
+    },
 }
